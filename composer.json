@@ -1,0 +1,17 @@
+{
+    "name": "coinflip/coinflip",
+    "version": "1.0.0",
+    "description": "A minimal PHP 8.4 library for simulating coin flips with customizable probability",
+    "type": "library",
+    "license": "ISC",
+    "require": {
+        "php": "^8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Coinflip\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
